@@ -85,7 +85,7 @@
         "settings": {}
       },
       "3689878185639872894": {
-        "type": "shopify://apps/rct-staging/blocks/add-tracking-code/01a18433-2b60-7858-8299-77ae1c9a7357",
+        "type": "shopify://apps/crosswalk-data-staging/blocks/add-tracking-code/01a18433-2b60-7858-8299-77ae1c9a7357",
         "disabled": false,
         "settings": {}
       }
